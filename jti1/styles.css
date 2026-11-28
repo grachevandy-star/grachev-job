@@ -1157,3 +1157,16 @@ body.modal-open {
     bottom: 0;
   }
 }
+
+/* MOBILE V12 — move portrait further right; width-driven and cross-browser */
+@media (max-width: 850px) {
+  .portrait {
+    right: -30%;
+  }
+}
+
+@media (max-width: 520px) {
+  .portrait {
+    right: -30%;
+  }
+}
